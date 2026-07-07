@@ -1,0 +1,2 @@
+# ACSO v2 research prototype dependencies
+PyYAML>=6.0
