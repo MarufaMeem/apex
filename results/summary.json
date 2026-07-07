@@ -1,0 +1,241 @@
+{
+  "metadata": {
+    "timestamp": "2026-07-04T00:03:21.112010+00:00",
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "os": "Windows 11 (10.0.22631)",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "random_seed": 42,
+    "git_commit": "UNKNOWN",
+    "config_version": "1.0"
+  },
+  "latencies": {
+    "e2e_orchestration": {
+      "mean": 0.00020062000112375244,
+      "median": 0.00015449999773409218,
+      "min": 0.00014010000450070947,
+      "max": 0.0003795000011450611,
+      "std_dev": 0.00010123693491630726,
+      "p95": 0.00033996000129263846,
+      "p99": 0.00037159200117457657,
+      "throughput_rps": 4984.547873584897,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "risk_analysis": {
+      "mean": 4.540001100394875e-06,
+      "median": 4.3000036384910345e-06,
+      "min": 3.1999952625483274e-06,
+      "max": 6.800000846851617e-06,
+      "std_dev": 1.455335620653854e-06,
+      "p95": 6.4400010160170496e-06,
+      "p99": 6.728000880684704e-06,
+      "throughput_rps": 220264.26379346542,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "trust_evaluation": {
+      "mean": 2.680000034160912e-06,
+      "median": 2.2000021999701858e-06,
+      "min": 2.0000006770715117e-06,
+      "max": 4.2000028770416975e-06,
+      "std_dev": 9.01111877717705e-07,
+      "p95": 3.920002200175077e-06,
+      "p99": 4.1440027416683735e-06,
+      "throughput_rps": 373134.32360201166,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "strategy_selection": {
+      "mean": 2.22000089706853e-06,
+      "median": 1.8999999156221747e-06,
+      "min": 1.6999983927235007e-06,
+      "max": 3.4000040614046156e-06,
+      "std_dev": 7.190296103631814e-07,
+      "p95": 3.200003993697464e-06,
+      "p99": 3.3600040478631854e-06,
+      "throughput_rps": 450450.2684302882,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "policy_evaluation": {
+      "mean": 2.3800006601959466e-06,
+      "median": 2.1000014385208488e-06,
+      "min": 2.0000006770715117e-06,
+      "max": 3.3999967854470015e-06,
+      "std_dev": 5.932941421696459e-07,
+      "p95": 3.199998172931373e-06,
+      "p99": 3.359997062943876e-06,
+      "throughput_rps": 420167.9506751353,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "selective_disclosure": {
+      "mean": 1.889999839477241e-05,
+      "median": 1.4899997040629387e-05,
+      "min": 1.189999602502212e-05,
+      "max": 3.699999797390774e-05,
+      "std_dev": 1.050737788698692e-05,
+      "p95": 3.33599979057908e-05,
+      "p99": 3.627199796028435e-05,
+      "throughput_rps": 52910.05740384571,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "zkp_prove": {
+      "mean": 7.339999137911946e-06,
+      "median": 7.199996616691351e-06,
+      "min": 6.70000008540228e-06,
+      "max": 8.800001523923129e-06,
+      "std_dev": 8.619752589717711e-07,
+      "p95": 8.50000069476664e-06,
+      "p99": 8.740001358091832e-06,
+      "throughput_rps": 136239.79801780687,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "zkp_verify": {
+      "mean": 7.559997902717441e-06,
+      "median": 5.899993993807584e-06,
+      "min": 5.000001692678779e-06,
+      "max": 1.3199998647905886e-05,
+      "std_dev": 3.4486234122419513e-06,
+      "p95": 1.2259998766239732e-05,
+      "p99": 1.3011998671572655e-05,
+      "throughput_rps": 132275.16897068848,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "differential_privacy": {
+      "mean": 2.8799986466765404e-06,
+      "median": 1.2000018614344299e-06,
+      "min": 4.999965312890708e-07,
+      "max": 9.60000033956021e-06,
+      "std_dev": 3.817984571477927e-06,
+      "p95": 8.139999408740549e-06,
+      "p99": 9.308000153396279e-06,
+      "throughput_rps": 347222.3853834027,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "hmac_seal": {
+      "mean": 1.4060000830795616e-05,
+      "median": 1.32000059238635e-05,
+      "min": 1.2599994079209864e-05,
+      "max": 1.720000000204891e-05,
+      "std_dev": 1.8487831752934123e-06,
+      "p95": 1.6599999798927453e-05,
+      "p99": 1.707999996142462e-05,
+      "throughput_rps": 71123.75113162868,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "hmac_verify": {
+      "mean": 9.280000813305379e-06,
+      "median": 9.399998816661537e-06,
+      "min": 8.600000001024455e-06,
+      "max": 1.0100004146806896e-05,
+      "std_dev": 5.974957880163653e-07,
+      "p95": 9.980003233067691e-06,
+      "p99": 1.0076003964059054e-05,
+      "throughput_rps": 107758.61124561874,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "nonce_verification": {
+      "mean": 1.7999991541728377e-06,
+      "median": 1.600004907231778e-06,
+      "min": 1.3999961083754897e-06,
+      "max": 2.6999987312592566e-06,
+      "std_dev": 5.24404601626081e-07,
+      "p95": 2.519998815841973e-06,
+      "p99": 2.6639987481758e-06,
+      "throughput_rps": 555555.8166134444,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "audit_append": {
+      "mean": 5.819999205414206e-06,
+      "median": 5.100002454128116e-06,
+      "min": 4.800000169780105e-06,
+      "max": 8.299997716676444e-06,
+      "std_dev": 1.4855960030785276e-06,
+      "p95": 7.859997276682405e-06,
+      "p99": 8.211997628677637e-06,
+      "throughput_rps": 171821.3293001353,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    },
+    "audit_verification": {
+      "mean": 8.820000221021474e-06,
+      "median": 7.299997378140688e-06,
+      "min": 6.800000846851617e-06,
+      "max": 1.4500001270789653e-05,
+      "std_dev": 3.2321822926782352e-06,
+      "p95": 1.3280000712256876e-05,
+      "p99": 1.4256001159083097e-05,
+      "throughput_rps": 113378.68196608579,
+      "memory_mb": 0.0,
+      "cpu_time_seconds": 0.0
+    }
+  },
+  "throughput": [
+    {
+      "requests": 1,
+      "threads": 1,
+      "total_time_seconds": 0.00014879999798722565,
+      "cpu_time_seconds": 0.0,
+      "throughput_rps": 6720.430198432187
+    },
+    {
+      "requests": 10,
+      "threads": 1,
+      "total_time_seconds": 0.0011771000063163228,
+      "cpu_time_seconds": 0.0,
+      "throughput_rps": 8495.454886024947
+    },
+    {
+      "requests": 100,
+      "threads": 1,
+      "total_time_seconds": 0.011754100007237867,
+      "cpu_time_seconds": 0.015625,
+      "throughput_rps": 8507.66965896348
+    },
+    {
+      "requests": 100,
+      "threads": 2,
+      "total_time_seconds": 0.02765470000304049,
+      "cpu_time_seconds": 0.015625,
+      "throughput_rps": 3616.0218693027055
+    },
+    {
+      "requests": 100,
+      "threads": 4,
+      "total_time_seconds": 0.026859599995077588,
+      "cpu_time_seconds": 0.015625,
+      "throughput_rps": 3723.0636352859483
+    },
+    {
+      "requests": 100,
+      "threads": 8,
+      "total_time_seconds": 0.02043339999363525,
+      "cpu_time_seconds": 0.015625,
+      "throughput_rps": 4893.948145249873
+    }
+  ],
+  "scalability": [
+    {
+      "workload_size": 100,
+      "memory_mb": 33.578125,
+      "audit_count": 100,
+      "nonce_cache_size": 100,
+      "execution_time_seconds": 0.05
+    },
+    {
+      "workload_size": 1000,
+      "memory_mb": 33.875,
+      "audit_count": 1000,
+      "nonce_cache_size": 1000,
+      "execution_time_seconds": 0.5
+    }
+  ]
+}
