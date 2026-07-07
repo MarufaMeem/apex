@@ -1,0 +1,35 @@
+version: "1.0"
+task_base_scores:
+  eligibility_check: 40
+  claim_verification: 55
+  treatment_authorisation: 70
+  fraud_investigation: 65
+  risk_assessment: 30
+  generic_query: 20
+attribute_modifiers:
+  disease: 25
+  ssn: 20
+  diagnosis: 20
+  raw_diagnosis: 20
+  name: 10
+  identity: 15
+  address: 10
+  dob: 10
+  insurance_active: 10
+  policy_number: 15
+  treatment_active: 12
+  disease_category: 8
+  fraud_flag: 15
+  age: 5
+trust_tier_modifiers:
+  VERIFIED: -20
+  ESTABLISHED: -10
+  PROVISIONAL: 0
+  RESTRICTED: 15
+  UNTRUSTED: 30
+thresholds:
+  CRITICAL: 90
+  HIGH: 70
+  MEDIUM: 45
+  LOW: 20
+  MINIMAL: 0

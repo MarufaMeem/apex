@@ -1,0 +1,17 @@
+version: "1.0"
+agents:
+  hospital-agent-01:
+    tier: ESTABLISHED
+    domain: medical
+  insurance-agent-01:
+    tier: VERIFIED
+    domain: medical
+  financial-agent-01:
+    tier: PROVISIONAL
+    domain: financial
+  legal-agent-01:
+    tier: RESTRICTED
+    domain: legal
+  demo-agent-01:
+    tier: PROVISIONAL
+    domain: generic

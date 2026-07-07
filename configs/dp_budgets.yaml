@@ -1,0 +1,14 @@
+version: "1.0"
+defaults:
+  global_ceiling: 10.0
+domains:
+  medical:
+    ceiling: 10.0
+  financial:
+    ceiling: 5.0
+  legal:
+    ceiling: 8.0
+  generic:
+    ceiling: 6.0
+  generic_insurance:
+    ceiling: 10.0

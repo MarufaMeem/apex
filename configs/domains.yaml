@@ -1,0 +1,27 @@
+version: "1.0"
+domains:
+  medical:
+    regulation: HIPAA-Basic
+    policy: medical
+    description: Healthcare agent-to-agent data exchange
+    risk_modifier: 5
+  financial:
+    regulation: HIPAA-Basic
+    policy: financial
+    description: Financial services data exchange
+    risk_modifier: 10
+  legal:
+    regulation: HIPAA-Basic
+    policy: legal
+    description: Legal domain data exchange
+    risk_modifier: 8
+  generic:
+    regulation: HIPAA-Basic
+    policy: generic
+    description: Generic low-sensitivity domain
+    risk_modifier: 0
+  generic_insurance:
+    regulation: HIPAA-Basic
+    policy: medical
+    description: Insurance eligibility and claims
+    risk_modifier: 5

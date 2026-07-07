@@ -1,0 +1,20 @@
+version: "1.0"
+always_protect:
+  - disease
+  - diagnosis
+  - raw_diagnosis
+  - ssn
+  - name
+  - identity
+  - address
+  - dob
+sensitive_for_risk:
+  - insurance_active
+  - policy_number
+  - treatment_active
+  - disease_category
+financial_identifiers:
+  - policy_number
+  - account_number
+  - credit_score
+  - transaction_history

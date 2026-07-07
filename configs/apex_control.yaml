@@ -1,0 +1,22 @@
+version: "1.0"
+horizons:
+  medical: 20
+  financial: 15
+  legal: 10
+  generic: 25
+  generic_insurance: 20
+kappa:
+  medical: 2.0
+  financial: 2.5
+  legal: 1.5
+  generic: 1.0
+  generic_insurance: 2.0
+reserve_factors:
+  VERIFIED: 0.7
+  ESTABLISHED: 0.85
+  PROVISIONAL: 1.0
+  RESTRICTED: 1.3
+  UNTRUSTED: 1.6
+risk_discount_max: 0.5
+gamma: 0.85
+allocation_rule: equal_division

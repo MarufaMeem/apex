@@ -1,0 +1,8 @@
+version: "1.0"
+protocol_version: acso-v2
+replay_skew_seconds: 300
+session_key_bytes: 32
+default_domain: medical
+default_trust_tier: PROVISIONAL
+default_max_risk: 85
+audit_required: true

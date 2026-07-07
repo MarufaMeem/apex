@@ -1,0 +1,78 @@
+version: "1.0"
+policies:
+  HIPAA-Basic:
+    max_risk: 85
+    forbidden_attributes:
+      - disease
+      - diagnosis
+      - raw_diagnosis
+      - ssn
+      - name
+      - identity
+      - address
+      - dob
+    requires_consent: true
+    audit_required: true
+  medical:
+    parent: HIPAA-Basic
+    max_risk: 75
+    min_strategy: SD
+    forbidden_attributes:
+      - disease
+      - diagnosis
+      - raw_diagnosis
+      - ssn
+      - name
+      - identity
+      - address
+      - dob
+    disclosure_schema:
+      eligibility_check:
+        - insurance_active
+        - age
+        - disease_category
+      claim_verification:
+        - insurance_active
+        - policy_number
+      risk_assessment:
+        - age
+      fraud_investigation:
+        - fraud_flag
+        - insurance_active
+  financial:
+    parent: HIPAA-Basic
+    max_risk: 70
+    min_strategy: ZKP
+    forbidden_attributes:
+      - disease
+      - diagnosis
+      - raw_diagnosis
+      - ssn
+      - name
+      - identity
+      - address
+      - dob
+      - account_number
+      - credit_score
+  legal:
+    parent: HIPAA-Basic
+    max_risk: 70
+    min_strategy: SD
+    forbidden_attributes:
+      - disease
+      - diagnosis
+      - raw_diagnosis
+      - ssn
+      - name
+      - identity
+      - address
+      - dob
+  generic:
+    parent: HIPAA-Basic
+    max_risk: 80
+    min_strategy: DP
+    forbidden_attributes:
+      - disease
+      - ssn
+      - name
+      - identity
